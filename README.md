@@ -2,7 +2,7 @@
 
 ## Summary
 
-IT Help Desk Dashboard for SharePoint
+IT Help Desk Dashboard for SharePoint.
 
 [picture of the solution in action, if possible]
 
